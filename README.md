@@ -38,7 +38,3 @@ Acesse [http://localhost:3000](http://localhost:3000)
 - [x] Tema coerente com conteúdo real
 - [x] Pelo menos 1 imagem por página
 - [x] Navegação usando `<Link>` (não `<a>`)
-
-## Autor
-
-**Henrique Andrade** — Desenvolvimento Web · 2026
